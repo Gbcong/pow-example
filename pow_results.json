@@ -1,0 +1,14 @@
+{
+  "4zeros": {
+    "nonce": 10512,
+    "input": "军桂10512",
+    "hash": "000066c38ce45bb9d53a7bf0408f4b242a426f2c75c80c784c2eb214cc25b32c",
+    "time_seconds": 0.023469209671020508
+  },
+  "5zeros": {
+    "nonce": 2981952,
+    "input": "军桂2981952",
+    "hash": "000005c2e4d095d9248d126dc2cd24e4e9e248c134403b754de2af8d5d3173fc",
+    "time_seconds": 6.431494474411011
+  }
+}
